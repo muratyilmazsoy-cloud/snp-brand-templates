@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" width="200" height="250" role="img" aria-label="Future Feature mascot placeholder">
+  <title>Future Feature — Vortex head, triangular SnP body (placeholder)</title>
+  <desc>
+    Placeholder mascot for the SnP / AUROCH brand. Final illustration
+    must replace this asset before launch (23 June 2026).
+  </desc>
+
+  <defs>
+    <radialGradient id="ff-vortex-fill" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#e8f0ff" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#5ec7ff" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#030b18" stop-opacity="0.6" />
+    </radialGradient>
+    <linearGradient id="ff-body-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#030b18" />
+      <stop offset="100%" stop-color="#061224" />
+    </linearGradient>
+  </defs>
+
+  <!-- Vortex head -->
+  <g transform="translate(100 70)">
+    <circle r="50" fill="url(#ff-vortex-fill)" />
+    <!-- Spiral arms (approximation) -->
+    <path d="M0 0 Q15 -10 25 -25 Q35 -38 18 -45" fill="none" stroke="#f0f4ff" stroke-width="2" stroke-opacity="0.65" />
+    <path d="M0 0 Q-12 12 -25 22 Q-40 32 -32 50" fill="none" stroke="#f0f4ff" stroke-width="2" stroke-opacity="0.55" />
+    <path d="M0 0 Q22 6 38 0 Q50 -6 48 -22" fill="none" stroke="#f0f4ff" stroke-width="2" stroke-opacity="0.45" />
+    <circle r="4" fill="#f0f4ff" />
+  </g>
+
+  <!-- Triangular SnP body -->
+  <polygon points="50,110 150,110 100,235" fill="url(#ff-body-fill)" stroke="#4ab8ff" stroke-width="1.5" stroke-opacity="0.6" />
+
+  <!-- SnP wordmark on body -->
+  <text x="100" y="180" font-family="Inter, Helvetica, Arial, sans-serif"
+        font-size="22" font-weight="600" letter-spacing="3"
+        fill="#f0f4ff" text-anchor="middle">SnP</text>
+
+  <!-- Placeholder watermark stripe -->
+  <text x="100" y="245" font-family="Inter, Helvetica, Arial, sans-serif"
+        font-size="8" letter-spacing="2"
+        fill="#4ab8ff" fill-opacity="0.7" text-anchor="middle">PLACEHOLDER · v1</text>
+</svg>

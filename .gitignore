@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+.npm/
+
+# HyperFrames render artifacts
+renders/
+*.mp4
+*.webm
+.hyperframes/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# HyperFrames cache (host-specific)
+.cache/
+
+# Symlinked node_modules in portrait/ subproject
+portrait/node_modules

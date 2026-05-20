@@ -1,0 +1,30 @@
+{
+  "name": "snp-brand-templates",
+  "version": "0.1.0",
+  "description": "SnP / AUROCH brand templates — HyperFrames + Vortex LUT approximation. Locked colors, mascot placeholder, 30-second demo video (landscape + portrait).",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muratyilmazsoy-cloud/snp-brand-templates.git"
+  },
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.6.29 preview",
+    "check": "npx --yes hyperframes@0.6.29 lint",
+    "render": "./render.sh",
+    "render:horizontal": "mkdir -p renders && npx --yes hyperframes@0.6.29 render -o renders/horizontal.mp4"
+  },
+  "devDependencies": {
+    "hyperframes": "^0.6.29"
+  },
+  "keywords": [
+    "snp",
+    "auroch",
+    "business-infrastructure",
+    "brand",
+    "hyperframes",
+    "vortex",
+    "video"
+  ]
+}

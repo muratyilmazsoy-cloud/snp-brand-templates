@@ -1,0 +1,15 @@
+{
+  "name": "snp-brand-demo-portrait",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.6.29 preview",
+    "render": "mkdir -p ../renders && npx --yes hyperframes@0.6.29 render -o ../renders/vertical.mp4"
+  },
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

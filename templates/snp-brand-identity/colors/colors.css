@@ -1,0 +1,51 @@
+/* ============================================================
+   SnP / AUROCH Brand Colors — LOCKED
+   ============================================================
+   Authority: ~/.claude/CLAUDE.md §6 Brand System (Visual Identity)
+   Mirror   : Claude Terminal/CLAUDE.md §6
+   Status   : LOCKED — do not change without Murat approval
+   ============================================================ */
+
+:root {
+  /* --- SnP brand locked colors --- */
+  --snp-navy:  #030b18;  /* primary background */
+  --snp-cyan:  #4ab8ff;  /* accent / glow */
+  --snp-white: #f0f4ff;  /* text / highlight */
+
+  /* --- Vortex LUT approximation ---
+     This is a CSS-only approximation of the DaVinci Resolve
+     "Vortex LUT" used in keynote video production.
+     For broadcast/keynote output, finalize in DaVinci with
+     the actual LUT file. CSS values below are for web/preview
+     compositions only.
+  */
+  --vortex-deep:      #061224;  /* shadow / deep field */
+  --vortex-glow:      #5ec7ff;  /* mid-tone glow */
+  --vortex-highlight: #e8f0ff;  /* spec highlight */
+
+  /* --- Typography scale ---
+     Use plain family names here. HyperFrames deterministic-font mapper
+     can't resolve `var(--snp-font-display)` from a property reference,
+     so scene-level CSS sets `font-family: Inter, ...` directly. */
+  --snp-font-display: Inter, sans-serif;
+  --snp-font-body:    Inter, sans-serif;
+
+  /* --- Timing tokens (motion design) --- */
+  --snp-ease-vortex: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --snp-dur-fast:    0.4s;
+  --snp-dur-medium:  0.8s;
+  --snp-dur-slow:    1.6s;
+}
+
+/* Quick utility classes for scene composition */
+.bg-snp-navy  { background-color: var(--snp-navy); }
+.bg-snp-cyan  { background-color: var(--snp-cyan); }
+.bg-snp-white { background-color: var(--snp-white); }
+
+.text-snp-navy  { color: var(--snp-navy); }
+.text-snp-cyan  { color: var(--snp-cyan); }
+.text-snp-white { color: var(--snp-white); }
+
+.bg-vortex-deep      { background-color: var(--vortex-deep); }
+.bg-vortex-glow      { background-color: var(--vortex-glow); }
+.bg-vortex-highlight { background-color: var(--vortex-highlight); }

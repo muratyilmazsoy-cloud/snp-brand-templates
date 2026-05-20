@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Scene 4 · Artık yalnız değilsin.</title>
+    <link rel="stylesheet" href="../../templates/snp-brand-identity/colors/colors.css" />
+    <link rel="stylesheet" href="../../templates/snp-brand-identity/brand.css" />
+    <style>
+      /* Scene 4 — 25–30s · Closing answer + AUROCH logo */
+      .s4-answer {
+        font-size: 112px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        color: var(--snp-white);
+        opacity: 0;
+        animation: s4-in 1.0s var(--snp-ease-vortex) 0.2s forwards;
+      }
+      .s4-mascot {
+        position: absolute;
+        bottom: 80px;
+        right: 80px;
+        width: 240px;
+        height: 300px;
+        opacity: 0;
+        transform: translateY(40px);
+        animation: s4-in 1.0s var(--snp-ease-vortex) 1.4s forwards;
+      }
+      .s4-brand {
+        position: absolute;
+        bottom: 120px;
+        left: 0;
+        right: 0;
+        text-align: center;
+      }
+      .s4-brand .name {
+        font-size: 56px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        color: var(--snp-cyan);
+        opacity: 0;
+        animation: s4-in 1.0s var(--snp-ease-vortex) 2.2s forwards;
+      }
+      .s4-brand .tag {
+        margin-top: 12px;
+        font-size: 26px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--snp-white);
+        opacity: 0;
+        animation: s4-in 1.0s var(--snp-ease-vortex) 2.8s forwards;
+      }
+      @keyframes s4-in {
+        from { opacity: 0; transform: translateY(30px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </head>
+  <body class="snp-stage">
+    <div class="content">
+      <h1 class="s4-answer">Artık yalnız değilsin.</h1>
+    </div>
+
+    <img class="s4-mascot" src="../../assets/future-feature-placeholder.svg" alt="Future Feature mascot" />
+
+    <div class="s4-brand">
+      <div class="name">AUROCH</div>
+      <div class="tag">Standards And Partners · Trust and run.</div>
+    </div>
+
+    <div class="scene-caption">Scene 4 / 4 · 0:25–0:30</div>
+  </body>
+</html>

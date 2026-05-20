@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>SnP · Business Infrastructure — 30 sec demo (portrait 1080x1920)</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="../templates/snp-brand-identity/colors/colors.css" />
+    <link rel="stylesheet" href="../templates/snp-brand-identity/brand.css" />
+    <style>
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--snp-navy); }
+      .clip {
+        position: absolute; inset: 0; opacity: 0;
+        display: flex; flex-direction: column; justify-content: center; align-items: center;
+        text-align: center; padding: 64px;
+      }
+      body, .clip, .clip h1, .clip p, .clip div { font-family: Inter, sans-serif; }
+      .c1 .headline   { font-size: 96px; font-weight: 600; letter-spacing: -0.025em; color: var(--snp-white); line-height: 1.05; }
+      .c1 .subline    { margin-top: 32px; font-size: 28px; color: var(--snp-cyan); }
+      .c2 .category   { font-size: 32px; font-weight: 500; color: var(--snp-cyan); letter-spacing: 0.06em; }
+      .c2 .headline   { margin-top: 18px; font-size: 64px; font-weight: 600; color: var(--snp-white); letter-spacing: -0.02em; line-height: 1.1; }
+      .c2 .legs       { margin-top: 56px; display: flex; flex-direction: column; align-items: stretch; gap: 24px; width: 100%; max-width: 900px; }
+      .c2 .leg        { background: rgba(74, 184, 255, 0.08); border: 1px solid rgba(74, 184, 255, 0.25); border-radius: 16px; padding: 28px; }
+      .c2 .leg h3     { font-size: 30px; color: var(--snp-cyan); margin-bottom: 12px; }
+      .c2 .leg p      { font-size: 22px; line-height: 1.4; color: var(--snp-white); opacity: 0.85; }
+      .c2 .plus       { font-size: 48px; color: var(--vortex-glow); text-align: center; }
+      .c3 .vortex     { position: absolute; top: 50%; left: 50%; width: 600px; height: 600px; transform: translate(-50%, -50%); }
+      .c3 .slogan     { position: relative; z-index: 2; font-size: 80px; font-weight: 600; letter-spacing: -0.02em; color: var(--snp-white); line-height: 1.05; }
+      .c3 .tagline    { position: relative; z-index: 2; margin-top: 32px; font-size: 30px; color: var(--snp-cyan); letter-spacing: 0.04em; }
+      .c4 .answer     { font-size: 88px; font-weight: 600; letter-spacing: -0.02em; color: var(--snp-white); line-height: 1.05; }
+      .c4 .mascot     { position: absolute; bottom: 280px; left: 50%; transform: translateX(-50%); width: 240px; height: 300px; }
+      .c4 .brand-bar  { position: absolute; bottom: 140px; left: 0; right: 0; text-align: center; }
+      .c4 .brand-bar .name { font-size: 56px; font-weight: 600; letter-spacing: 0.04em; color: var(--snp-cyan); }
+      .c4 .brand-bar .tag  { margin-top: 12px; font-size: 22px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--snp-white); }
+    </style>
+  </head>
+  <body class="snp-stage">
+    <div id="root"
+         data-composition-id="main"
+         data-start="0"
+         data-duration="30"
+         data-width="1080"
+         data-height="1920">
+
+      <div id="s1" class="clip c1" data-start="0" data-duration="5" data-track-index="1">
+        <h1 class="headline">Hep böyle mi kalacağım?</h1>
+        <p class="subline">— Türkiye'den bir soru. Cevap, dünyaya.</p>
+      </div>
+
+      <div id="s2" class="clip c2" data-start="5" data-duration="10" data-track-index="1">
+        <div class="category">BUSINESS INFRASTRUCTURE</div>
+        <h1 class="headline">İş, iki ayak üzerinde durur.</h1>
+        <div class="legs">
+          <div class="leg" id="s2-leg-left">
+            <h3>Mali Altyapı</h3>
+            <p>Para hareketi, fatura, vergi, mutabakat.<br/>50 yıldır var. Görüldü.</p>
+          </div>
+          <div class="plus" id="s2-plus">+</div>
+          <div class="leg" id="s2-leg-right">
+            <h3>İlişkisel Altyapı</h3>
+            <p>Kim kimle, ne zaman, hangi sıklıkta.<br/>Hafızada kaldı. Bugün dijitalleşiyor.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="s3" class="clip c3" data-start="15" data-duration="10" data-track-index="1">
+        <img class="vortex" id="s3-vortex" src="../assets/vortex.svg" alt="VORTEX" />
+        <h1 class="slogan">Every action has a karma.</h1>
+        <p class="tagline">We didn't invent it. We made it visible.</p>
+      </div>
+
+      <div id="s4" class="clip c4" data-start="25" data-duration="5" data-track-index="1">
+        <h1 class="answer">Artık yalnız değilsin.</h1>
+        <img class="mascot" id="s4-mascot" src="../assets/future-feature-placeholder.svg" alt="Future Feature mascot" />
+        <div class="brand-bar">
+          <div class="name" id="s4-name">AUROCH</div>
+          <div class="tag" id="s4-tag">Standards And Partners · Trust and run.</div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Portrait composition timeline — 30 s. Mirror of landscape with hard-kill set() ops.
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+
+      // Scene 1 — 0–5 s
+      tl.to("#s1", { opacity: 1, duration: 0.6 }, 0.2);
+      tl.from("#s1 .headline", { y: 40, opacity: 0, duration: 1.0 }, 0.4);
+      tl.from("#s1 .subline",  { y: 20, opacity: 0, duration: 0.8 }, 1.4);
+      tl.to("#s1", { opacity: 0, duration: 0.5 }, 4.5);
+      tl.set("#s1", { opacity: 0 }, 5.0);
+
+      // Scene 2 — 5–15 s
+      tl.to("#s2", { opacity: 1, duration: 0.6 }, 5.0);
+      tl.from("#s2 .category", { y: 20, opacity: 0, duration: 0.8 }, 5.2);
+      tl.from("#s2 .headline", { y: 30, opacity: 0, duration: 1.0 }, 5.8);
+      tl.from("#s2-leg-left",  { y: 30, opacity: 0, duration: 0.8 }, 7.0);
+      tl.from("#s2-plus",      {       opacity: 0, duration: 0.4 }, 7.6);
+      tl.from("#s2-leg-right", { y: 30, opacity: 0, duration: 0.8 }, 7.8);
+      tl.to("#s2", { opacity: 0, duration: 0.5 }, 14.5);
+      tl.set("#s2", { opacity: 0 }, 15.0);
+
+      // Scene 3 — 15–25 s
+      tl.to("#s3", { opacity: 1, duration: 0.6 }, 15.0);
+      tl.from("#s3-vortex", { scale: 0.6, opacity: 0, duration: 1.4, transformOrigin: "50% 50%" }, 15.0);
+      tl.to("#s3-vortex",   { rotation: 60, duration: 10, ease: "none", repeat: 0 }, 15.0);
+      tl.from("#s3 .slogan",  { y: 30, opacity: 0, duration: 1.0 }, 16.2);
+      tl.from("#s3 .tagline", { y: 20, opacity: 0, duration: 0.8 }, 17.6);
+      tl.to("#s3", { opacity: 0, duration: 0.5 }, 24.5);
+      tl.set("#s3", { opacity: 0 }, 25.0);
+
+      // Scene 4 — 25–30 s
+      tl.to("#s4", { opacity: 1, duration: 0.6 }, 25.0);
+      tl.from("#s4 .answer", { y: 30, opacity: 0, duration: 0.9 }, 25.2);
+      tl.from("#s4-mascot",  { y: 40, opacity: 0, duration: 0.9 }, 26.3);
+      tl.from("#s4-name",    { y: 20, opacity: 0, duration: 0.8 }, 27.1);
+      tl.from("#s4-tag",     { y: 16, opacity: 0, duration: 0.8 }, 27.7);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

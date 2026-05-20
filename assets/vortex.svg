@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360" role="img" aria-label="VORTEX symbol (Whirlpool Galaxy M51 inspired)">
+  <title>VORTEX — SnP / AUROCH brand symbol</title>
+  <desc>
+    Whirlpool Galaxy M51-inspired spiral. Cyan glow on navy background.
+    Used as the central visual mark across all SnP brand surfaces.
+  </desc>
+
+  <defs>
+    <radialGradient id="vortex-core" cx="50%" cy="50%" r="45%">
+      <stop offset="0%"  stop-color="#e8f0ff" stop-opacity="0.95" />
+      <stop offset="30%" stop-color="#5ec7ff" stop-opacity="0.65" />
+      <stop offset="65%" stop-color="#4ab8ff" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#030b18" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="vortex-halo" cx="50%" cy="50%" r="55%">
+      <stop offset="0%"  stop-color="#4ab8ff" stop-opacity="0.0" />
+      <stop offset="80%" stop-color="#4ab8ff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#4ab8ff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Halo -->
+  <circle cx="180" cy="180" r="170" fill="url(#vortex-halo)" />
+
+  <!-- Galaxy disk -->
+  <circle cx="180" cy="180" r="120" fill="url(#vortex-core)" />
+
+  <!-- Spiral arms (approximation) -->
+  <g fill="none" stroke="#f0f4ff" stroke-width="1.5" stroke-linecap="round">
+    <path d="M180 180 Q220 140 260 145 Q300 155 290 200 Q280 245 230 250" stroke-opacity="0.6" />
+    <path d="M180 180 Q140 220 100 215 Q60 205 70 160 Q80 115 130 110" stroke-opacity="0.6" />
+    <path d="M180 180 Q200 130 245 110 Q285 95 295 130" stroke-opacity="0.4" />
+    <path d="M180 180 Q160 230 115 250 Q75 265 65 230" stroke-opacity="0.4" />
+  </g>
+
+  <!-- Bright core -->
+  <circle cx="180" cy="180" r="6" fill="#f0f4ff" />
+  <circle cx="180" cy="180" r="18" fill="#f0f4ff" fill-opacity="0.15" />
+</svg>

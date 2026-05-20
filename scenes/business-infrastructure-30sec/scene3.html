@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Scene 3 · Every action has a karma.</title>
+    <link rel="stylesheet" href="../../templates/snp-brand-identity/colors/colors.css" />
+    <link rel="stylesheet" href="../../templates/snp-brand-identity/brand.css" />
+    <style>
+      /* Scene 3 — 15–25s · Universal slogan */
+      .s3-vortex {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 480px;
+        height: 480px;
+        transform: translate(-50%, -50%) scale(0.6);
+        opacity: 0;
+        animation: s3-vortex-in 1.6s var(--snp-ease-vortex) 0s forwards,
+                   s3-vortex-spin 60s linear 0s infinite;
+      }
+      .s3-slogan {
+        position: relative;
+        z-index: 2;
+        font-size: 112px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        color: var(--snp-white);
+        opacity: 0;
+        animation: s3-in 1.2s var(--snp-ease-vortex) 1.0s forwards;
+      }
+      .s3-tagline {
+        position: relative;
+        z-index: 2;
+        margin-top: 32px;
+        font-size: 32px;
+        color: var(--snp-cyan);
+        letter-spacing: 0.04em;
+        opacity: 0;
+        animation: s3-in 1.0s var(--snp-ease-vortex) 2.6s forwards;
+      }
+      .s3-fade-out { animation: s3-out 0.6s ease-in 9.4s forwards; }
+      @keyframes s3-vortex-in {
+        to { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
+      }
+      @keyframes s3-vortex-spin {
+        from { transform: translate(-50%, -50%) rotate(0deg); }
+        to   { transform: translate(-50%, -50%) rotate(360deg); }
+      }
+      @keyframes s3-in {
+        from { opacity: 0; transform: translateY(30px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes s3-out { to { opacity: 0; } }
+    </style>
+  </head>
+  <body class="snp-stage">
+    <img class="s3-vortex" src="../../assets/vortex.svg" alt="VORTEX" />
+    <div class="content s3-fade-out">
+      <h1 class="s3-slogan">Every action has a karma.</h1>
+      <p class="s3-tagline">We didn't invent it. We made it visible.</p>
+    </div>
+    <div class="scene-caption">Scene 3 / 4 · 0:15–0:25</div>
+  </body>
+</html>

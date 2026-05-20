@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Scene 2 · Business Infrastructure — iki ayak</title>
+    <link rel="stylesheet" href="../../templates/snp-brand-identity/colors/colors.css" />
+    <link rel="stylesheet" href="../../templates/snp-brand-identity/brand.css" />
+    <style>
+      /* Scene 2 — 5–15s · Category definition: 2 legs */
+      .s2-category {
+        font-size: 40px;
+        font-weight: 500;
+        color: var(--snp-cyan);
+        letter-spacing: 0.04em;
+        opacity: 0;
+        animation: s2-in 0.8s var(--snp-ease-vortex) 0s forwards;
+      }
+      .s2-headline {
+        margin-top: 18px;
+        font-size: 84px;
+        font-weight: 600;
+        color: var(--snp-white);
+        letter-spacing: -0.02em;
+        opacity: 0;
+        animation: s2-in 1.0s var(--snp-ease-vortex) 0.6s forwards;
+      }
+      .s2-legs {
+        margin-top: 64px;
+        display: grid;
+        grid-template-columns: 1fr 80px 1fr;
+        align-items: center;
+        gap: 32px;
+        max-width: 1500px;
+      }
+      .s2-leg {
+        background: rgba(74, 184, 255, 0.08);
+        border: 1px solid rgba(74, 184, 255, 0.25);
+        border-radius: 16px;
+        padding: 36px 32px;
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      .s2-leg.left  { animation: s2-in 1.0s var(--snp-ease-vortex) 1.8s forwards; }
+      .s2-leg.right { animation: s2-in 1.0s var(--snp-ease-vortex) 2.6s forwards; }
+      .s2-leg h3 {
+        font-size: 32px;
+        color: var(--snp-cyan);
+        margin-bottom: 16px;
+      }
+      .s2-leg p {
+        font-size: 22px;
+        line-height: 1.4;
+        color: var(--snp-white);
+        opacity: 0.85;
+      }
+      .s2-plus {
+        font-size: 64px;
+        color: var(--vortex-glow);
+        text-align: center;
+        opacity: 0;
+        animation: s2-in 0.6s ease-out 3.2s forwards;
+      }
+      .s2-fade-out {
+        animation: s2-out 0.6s ease-in 9.4s forwards;
+      }
+      @keyframes s2-in {
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes s2-out {
+        to { opacity: 0; }
+      }
+    </style>
+  </head>
+  <body class="snp-stage">
+    <div class="content s2-fade-out">
+      <div class="s2-category">BUSINESS INFRASTRUCTURE</div>
+      <h1 class="s2-headline">İş, iki ayak üzerinde durur.</h1>
+
+      <div class="s2-legs">
+        <div class="s2-leg left">
+          <h3>Mali Altyapı</h3>
+          <p>Para hareketi, fatura, vergi, muhasebe, mutabakat.<br/>
+          50 yıldır var. Görüldü.</p>
+        </div>
+        <div class="s2-plus">+</div>
+        <div class="s2-leg right">
+          <h3>İlişkisel Altyapı</h3>
+          <p>Kim kimle, ne zaman, hangi sıklıkta, ne sıcaklıkta.<br/>
+          Hep insan hafızasında kaldı. Bugün dijitalleşiyor.</p>
+        </div>
+      </div>
+    </div>
+    <div class="scene-caption">Scene 2 / 4 · 0:05–0:15</div>
+  </body>
+</html>
